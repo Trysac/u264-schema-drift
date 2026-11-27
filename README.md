@@ -6,8 +6,10 @@ Upstream teams add a column, start sending an ID as text or let a field go null,
 
 ## Installation
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```bash
-pip install trysac-schema-drift
+pip install "git+https://github.com/Trysac/u264-schema-drift"
 ```
 
 ## Usage
